@@ -2,7 +2,7 @@
 # Aluguel de imóveis no Brasil: análise exploratória e preparação de dados
 
 MVP da disciplina de Análise de Dados e Boas Práticas.
-**Autor:** João Pedro Paciello Sobrinho Ribeiro
+**Autor:** Bruno Paciello Sobrinho
 
 ## Objetivo
 Entender quais características de um imóvel (cidade, área, mobília etc.) se associam ao valor do aluguel e preparar os dados para um futuro modelo de regressão. O alvo é `rent`, o aluguel mensal sem condomínio, IPTU e seguro.
